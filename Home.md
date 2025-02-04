@@ -27,6 +27,7 @@
 Resistors:
 |Expected (k&Omega)|Measured (k&Omega)|
 |5% tolerance|-|
+|-|-|
 |1|.983|
 |220|218.1|
 |4.7|4.671|
