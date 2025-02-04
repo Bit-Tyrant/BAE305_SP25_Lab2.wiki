@@ -36,9 +36,12 @@ Resistors:
 |2.2|2.168|
 |5.1|4.98|
 
-Circuit 1
-Circuit Measured  8.13kOhms 
-Circuit- 9.99V
+|Circuit 1|-|
+|-|-|
+|Resistance (k&Omega)|8.13|
+|Voltage (V)|9.99|
+
+
 R1-1.209V
 R2-2.665V
 R3-6.118V
@@ -47,39 +50,32 @@ Circuit measured 1.24mA, calculated 1.23mA
 
 Circuit 2
 
-Current Label
-Measured Value
-I1
-1.49 mA
-I2/3
-0.4mA
-I4
-0.03mA
-I5
-1.2mA
+|Label|Measured (mA)|
+|I1|1.49|
+|I2/3|0.4|
+|I4|0.03|
+|I5|1.2|
 
 
 TOTAL Voltage Drop:9.98V
 
 
 VOLTAGE
-Measured Magnitude
-Calculated Voltages
-V1
-7.04V
-7V
-V2
-0.912V
-0.935V
-V3
-2.026V
-2.174V
-V4
-2.941V
-3V
-V5
-2.941V
-3V
+|Label|Measured (V)|Calculated (V)|
+|-|-|-|
+|V1|7.04|7|
+|V2|0.912|0.935|
+|V3|2.026|2.174|
+|V4|2.941|3|
+|V5|2.941|3|
 
 
-Voltage across R4: 8.05V, Current: 2.12mA, 24.3 kOhm equivalent resistance
+<figure>
+| Voltage (V)| Current (mA)| R~eq~ (k&Omega)|
+|Label|Measured|Calculated|
+|-|-|-|
+|V~TH~ (V)|8.05|-|
+|I~N~ (mA)|2.12|-| 
+|R~TH~/R~N~ (k&Omega|24.3|-|
+<figcaption> *Table 3*. Thevenin-Norton Equivalents
+<figure>
