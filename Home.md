@@ -2,8 +2,11 @@
 *AKA, How I learned what Norton and Thevenin were on about*
 
 ## The Picture Section, Until I reorganize
-![20250130_142322](https://github.com/user-attachments/assets/37a1a2d3-7095-4a99-8ef8-1d5173266947)
-*Image 1*. The initial setup of equipment used in this lab.
+
+<figure>
+  <![20250130_142322](https://github.com/user-attachments/assets/37a1a2d3-7095-4a99-8ef8-1d5173266947)>
+  <figcaption> *Image 1*. The initial setup of equipment used in this lab.
+<figure>
 
 ![20250130_144048](https://github.com/user-attachments/assets/b4f818d4-227a-4e49-972f-058ee863faef)
 *Image 2*. Side angle of Andrew soldering resistors for the lab onto a circuit board.
@@ -70,12 +73,11 @@ VOLTAGE
 |V5|2.941|3|
 
 
-<figure>
 | Voltage (V)| Current (mA)| R~eq~ (k&Omega)|
 |Label|Measured|Calculated|
 |-|-|-|
 |V~TH~ (V)|8.05|-|
 |I~N~ (mA)|2.12|-| 
 |R~TH~/R~N~ (k&Omega|24.3|-|
-<figcaption> *Table 3*. Thevenin-Norton Equivalents
-<figure>
+*Table 3*. Thevenin-Norton Equivalents
+
