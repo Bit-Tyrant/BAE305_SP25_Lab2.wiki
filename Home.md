@@ -3,10 +3,8 @@
 
 ## The Picture Section, Until I reorganize
 
-<figure>
-  <img src="https://github.com/user-attachments/assets/37a1a2d3-7095-4a99-8ef8-1d5173266947" alt="It's an image")
-  <figcaption> *Image 1*. The initial setup of equipment used in this lab.
-<figure>
+![20250130_142322](https://github.com/user-attachments/assets/6a1db589-6781-46bf-9ba9-060699420a43)
+*Image 1*. The initial setup of equipment used in this lab.
 
 ![20250130_144048](https://github.com/user-attachments/assets/b4f818d4-227a-4e49-972f-058ee863faef)
 *Image 2*. Side angle of Andrew soldering resistors for the lab onto a circuit board.
@@ -27,40 +25,52 @@
 *Image 7*. Close-up, top view of the circuit.
 
 ## The Data Section, Until I reorganize
-Resistors:
-|Expected (k&Omega)|Measured (k&Omega)|
-|5% tolerance|-|
-|-|-|
-|1|.983|
-|220|218.1|
-|4.7|4.671|
-|6.8|6.7|
-|5.15|4.88|
-|2.2|2.168|
-|5.1|4.98|
 
-|Circuit 1|-|
+### Setup
+Resistors:
+|Circuit/Resistor Label|Expected (k&Omega)|Measured (k&Omega)|
+|-|-|-|
+|C1/R<sub>1</sub>|1|.983|
+|C2/R<sub>4</sub>|220|218.1|
+|C2/R<sub>1</sub>|4.7|4.671|
+|C2/R<sub>2</sub>|6.8|6.7|
+|C2/R<sub>3</sub>|15|14.88|
+|C1/R<sub>2</sub> and C2/R<sub>5</sub>|2.2|2.168|
+|C1/R<sub>3</sub>|5.1|4.98|
+
+*Table 1*. Provided resistors and their measured values, with 5% tolerance.
+
+### Circuit 1
 |-|-|
 |Resistance (k&Omega)|8.13|
 |Voltage (V)|9.99|
 
 
-R1-1.209V
-R2-2.665V
-R3-6.118V
+|Label|Measured (V)|
+|-|-|
+|R<sub>1</sub>|1.209|
+|R<sub>2</sub>|2.665|
+|R<sub>3</sub>|6.118|
 
-Circuit measured 1.24mA, calculated 1.23mA
+*Table 2*. Voltage drop across each resistor in the circuit.
 
-Circuit 2
+|Calculated (mA)|Measured (mA)| 
+|-|-|
+|1.23|1.24|
+
+### Circuit 2
+|-|-|
+|Voltage (V)|9.98|
 
 |Label|Measured (mA)|
-|I1|1.49|
-|I2/3|0.4|
-|I4|0.03|
-|I5|1.2|
+|-|-|
+|I<sub>1</sub>|1.49|
+|I<sub>2/3</sub>|0.4|
+|I<sub>4</sub>|0.03|
+|I<sub>5</sub>|1.2|
 
+*Table 1*. Measured Currents on Circuit 2
 
-TOTAL Voltage Drop:9.98V
 
 
 VOLTAGE
@@ -72,6 +82,7 @@ VOLTAGE
 |V4|2.941|3|
 |V5|2.941|3|
 
+*Table 2*. Voltages Comparison
 
 | Voltage (V)| Current (mA)| R~eq~ (k&Omega)|
 |Label|Measured|Calculated|
@@ -79,5 +90,6 @@ VOLTAGE
 |V~TH~ (V)|8.05|-|
 |I~N~ (mA)|2.12|-| 
 |R~TH~/R~N~ (k&Omega|24.3|-|
+
 *Table 3*. Thevenin-Norton Equivalents
 
