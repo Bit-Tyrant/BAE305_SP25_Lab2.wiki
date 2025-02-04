@@ -4,7 +4,7 @@
 ## The Picture Section, Until I reorganize
 
 <figure>
-  <![20250130_142322](https://github.com/user-attachments/assets/37a1a2d3-7095-4a99-8ef8-1d5173266947)>
+![20250130_142322](https://github.com/user-attachments/assets/37a1a2d3-7095-4a99-8ef8-1d5173266947)
   <figcaption> *Image 1*. The initial setup of equipment used in this lab.
 <figure>
 
