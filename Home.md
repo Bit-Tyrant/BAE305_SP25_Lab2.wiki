@@ -138,6 +138,24 @@ VOLTAGE
 
 ## Discussion
 ***
+Pertaining to Circuit 2...
+
+The currents, as seen in *Table 1*, are 0.22mA different from the expected values according to Kirchhoff's Current Law. Based on KCL, the current going across R<sub>1</sub> (I<sub>1</sub>) and heading into the next node should be equal to the currents leaving the node (I<sub>2/3</sub>, I<sub>4</sub>, and I<sub>5</sub>), but they are different currents.
+
+The voltages, as seen in *Table 2*, comply with Kirchhoff's Voltage Law. Based on KVL, the sum of all the voltages around any closed loop in a circuit is equal to zero.
+
+|Total Power (W)||
+|-|-|
+
+|Label|Power Dissipated (W)|
+|-|-|
+|R<sub>1</sub>||
+|R<sub>2</sub>||
+|R<sub>3</sub>||
+|R<sub>4</sub>||
+|R<sub>5</sub>||
+
+*Table 4*. Power dissipated by each resistor, calculated.
 
 ## Conclusion
 ***
