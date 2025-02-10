@@ -9,10 +9,50 @@ By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 ## Materials
 ***
 
-### Assembly Procedures
+•	A soldering station
+
+•	A small piece of solder
+
+•	Solder protoboard
+
+•	Resistors: 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
+
+
+## Assembly Procedures
 ***
 
-### Test Equipment
+### Initialization
+
+![20250130_142322](https://github.com/user-attachments/assets/282d98ee-2e8b-4fca-bc6f-41f6b366006f)
+*Image 1*. The initial setup of equipment used in this lab.
+
+
+### Circuit 1
+
+We set the temperature of the soldering iron to 700 &deg;C, tinned the soldering iron, and made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
+
+
+![20250130_144112](https://github.com/user-attachments/assets/f6cc3deb-4c1b-4d93-95c1-7d4314b15d8b)
+*Image 2*. Front angle of Andrew soldering.
+
+
+<p align="center">
+    <img src=https://github.com/user-attachments/assets/71eb6b21-b053-4c99-84ff-2e4f2424f675>
+</p;>
+
+*Image 3*. Close-up view of solder protoboard and its completed circuit
+
+
+### Circuit 2
+
+As with the 1st circuit, the 2nd circuit was designed to match the circuit diagram provided in the Lab assignment.
+
+
+![20250130_152656](https://github.com/user-attachments/assets/055f892d-8fcd-44d8-8500-21515264e7b4)
+*Image 4*. Close-up, top view of the circuit.
+
+
+## Test Equipment
 ***
 
 1.) Fluke 87 V DMM
@@ -22,7 +62,12 @@ By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 ## Test Procedure
 ***
 
-### Test Results
+### Circuit 1
+
+![20250130_150955](https://github.com/user-attachments/assets/5773d9e4-2833-40d2-bc65-100e2090a847)
+*Image 5*. The setup for the circuit board's connection to a power source and the DMM.
+
+## Test Results
 ***
 
 ### Setup
@@ -91,30 +136,10 @@ VOLTAGE
 
 *Table 3*. Thevenin-Norton Equivalents
 
-### Discussion
+## Discussion
 ***
 
-### Conclusion
+## Conclusion
 ***
 
-![20250130_142322](https://github.com/user-attachments/assets/56ca6b3b-3af7-483a-9d4e-741238569080)
-*Image 1*. The initial setup of equipment used in this lab.
-
-![20250130_144048](https://github.com/user-attachments/assets/b4f818d4-227a-4e49-972f-058ee863faef)
-*Image 2*. Side angle of Andrew soldering resistors for the lab onto a circuit board.
-
-![20250130_144100](https://github.com/user-attachments/assets/100c6cad-0df1-4fea-9b7d-84587289f31a)
-*Image 3*. Over the shoulder shot of Andrew soldering resistors.
-
-![20250130_144112](https://github.com/user-attachments/assets/2c91bcef-73e1-4929-a1cb-282866f7baaa)
-*Image 4*. Front angle of Andrew soldering.
-
-![20250130_150955](https://github.com/user-attachments/assets/483108c4-380c-4e4f-8f33-ec83a7c6238a)
-*Image 5*. The setup for the circuit board's connection to a power source and the DMM.
-
-![20250130_152646](https://github.com/user-attachments/assets/4e733faa-e822-4b4d-bf0e-abc61b17019e)
-*Image 6*. Close-up, side view of the resistors in the circuit.
-
-![20250130_152656](https://github.com/user-attachments/assets/055f892d-8fcd-44d8-8500-21515264e7b4)
-*Image 7*. Close-up, top view of the circuit.
 
