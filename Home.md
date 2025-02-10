@@ -25,6 +25,72 @@ By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 ### Test Results
 ***
 
+### Setup
+Resistors:
+|Circuit/Resistor Label|Expected (k&Omega;)|Measured (k&Omega;)|
+|-|-|-|
+|C1/R<sub>1</sub>|1|.983|
+|C2/R<sub>4</sub>|220|218.1|
+|C2/R<sub>1</sub>|4.7|4.671|
+|C2/R<sub>2</sub>|6.8|6.7|
+|C2/R<sub>3</sub>|15|14.88|
+|C1/R<sub>2</sub> and C2/R<sub>5</sub>|2.2|2.168|
+|C1/R<sub>3</sub>|5.1|4.98|
+
+*Table 1*. Provided resistors and their measured values, with 5% tolerance.
+
+### Circuit 1
+|Resistance (k&Omega;)|8.13|
+|-|-|
+|Voltage (V)|9.99|
+
+
+|Label|Measured (V)|
+|-|-|
+|R<sub>1</sub>|1.209|
+|R<sub>2</sub>|2.665|
+|R<sub>3</sub>|6.118|
+
+*Table 2*. Voltage drop across each resistor in the circuit.
+
+|Calculated (mA)|Measured (mA)| 
+|-|-|
+|1.23|1.24|
+
+### Circuit 2
+|Voltage (V)|9.98|
+|-|-|
+
+|Label|Measured (mA)|
+|-|-|
+|I<sub>1</sub>|1.49|
+|I<sub>2/3</sub>|0.4|
+|I<sub>4</sub>|0.03|
+|I<sub>5</sub>|1.2|
+
+*Table 1*. Measured Currents on Circuit 2
+
+
+
+VOLTAGE
+|Label|Measured (V)|Calculated (V)|
+|-|-|-|
+|V<sub>1</sub>|7.04|7|
+|V<sub>2</sub>|0.912|0.935|
+|V<sub>3</sub>|2.026|2.174|
+|V<sub>4</sub>|2.941|3|
+|V<sub>5</sub>|2.941|3|
+
+*Table 2*. Voltages Comparison
+
+|Label|Measured|Calculated|
+|-|-|-|
+|V<sub>TH</sub> (V)|8.05|-|
+|I<sub>N</sub> (mA)|2.12|-| 
+|R<sub>TH</sub>/<sub>N</sub> (k&Omega;)|24.3|-|
+
+*Table 3*. Thevenin-Norton Equivalents
+
 ### Discussion
 ***
 
@@ -51,73 +117,4 @@ By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 
 ![20250130_152656](https://github.com/user-attachments/assets/055f892d-8fcd-44d8-8500-21515264e7b4)
 *Image 7*. Close-up, top view of the circuit.
-
-## The Data Section, Until I reorganize
-
-### Setup
-Resistors:
-|Circuit/Resistor Label|Expected (k&Omega)|Measured (k&Omega)|
-|-|-|-|
-|C1/R<sub>1</sub>|1|.983|
-|C2/R<sub>4</sub>|220|218.1|
-|C2/R<sub>1</sub>|4.7|4.671|
-|C2/R<sub>2</sub>|6.8|6.7|
-|C2/R<sub>3</sub>|15|14.88|
-|C1/R<sub>2</sub> and C2/R<sub>5</sub>|2.2|2.168|
-|C1/R<sub>3</sub>|5.1|4.98|
-
-*Table 1*. Provided resistors and their measured values, with 5% tolerance.
-
-### Circuit 1
-|-|-|
-|Resistance (k&Omega)|8.13|
-|Voltage (V)|9.99|
-
-
-|Label|Measured (V)|
-|-|-|
-|R<sub>1</sub>|1.209|
-|R<sub>2</sub>|2.665|
-|R<sub>3</sub>|6.118|
-
-*Table 2*. Voltage drop across each resistor in the circuit.
-
-|Calculated (mA)|Measured (mA)| 
-|-|-|
-|1.23|1.24|
-
-### Circuit 2
-|-|-|
-|Voltage (V)|9.98|
-
-|Label|Measured (mA)|
-|-|-|
-|I<sub>1</sub>|1.49|
-|I<sub>2/3</sub>|0.4|
-|I<sub>4</sub>|0.03|
-|I<sub>5</sub>|1.2|
-
-*Table 1*. Measured Currents on Circuit 2
-
-
-
-VOLTAGE
-|Label|Measured (V)|Calculated (V)|
-|-|-|-|
-|V1|7.04|7|
-|V2|0.912|0.935|
-|V3|2.026|2.174|
-|V4|2.941|3|
-|V5|2.941|3|
-
-*Table 2*. Voltages Comparison
-
-| Voltage (V)| Current (mA)| R~eq~ (k&Omega)|
-|Label|Measured|Calculated|
-|-|-|-|
-|V~TH~ (V)|8.05|-|
-|I~N~ (mA)|2.12|-| 
-|R~TH~/R~N~ (k&Omega|24.3|-|
-
-*Table 3*. Thevenin-Norton Equivalents
 
