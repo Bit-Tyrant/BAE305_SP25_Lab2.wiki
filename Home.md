@@ -1,9 +1,37 @@
 # Lab 2 -- For Good Measure: Basic Circuits
-*AKA, How I learned what Norton and Thevenin were on about*
+***
 
-## The Picture Section, Until I reorganize
+By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 
-![20250130_142322](https://github.com/user-attachments/assets/6a1db589-6781-46bf-9ba9-060699420a43)
+## Summary
+***
+
+## Materials
+***
+
+### Assembly Procedures
+***
+
+### Test Equipment
+***
+
+1.) Fluke 87 V DMM
+
+2.) Power Supply
+
+## Test Procedure
+***
+
+### Test Results
+***
+
+### Discussion
+***
+
+### Conclusion
+***
+
+![20250130_142322](https://github.com/user-attachments/assets/56ca6b3b-3af7-483a-9d4e-741238569080)
 *Image 1*. The initial setup of equipment used in this lab.
 
 ![20250130_144048](https://github.com/user-attachments/assets/b4f818d4-227a-4e49-972f-058ee863faef)
