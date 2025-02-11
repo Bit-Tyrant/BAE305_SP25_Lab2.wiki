@@ -61,7 +61,7 @@ As with the 1st circuit, the 2nd circuit was designed to match the circuit diagr
 
 2.) Power Supply
 
-## Test Procedure
+## Test Procedure and Results
 ***
 Test results were acquired using the following procedure:
 
@@ -72,7 +72,7 @@ The DC Power Supply in circuit 1 was set at 10VDC and connect it to the circuit,
 ![20250130_150955](https://github.com/user-attachments/assets/5773d9e4-2833-40d2-bc65-100e2090a847)
 *Image 5*. The setup for the circuit board's connection to a power source and the DMM.
 
-## Test Results
+### Test Results
 ***
 
 ### Setup
@@ -124,16 +124,6 @@ All values were recorded in tables, with table 1 being for currents and table 2 
 *Table 1*. Measured Currents on Circuit 2
 
 
-
-The team further went to uncover the circuits Thevenin-Northn Equivalents using the following procedure as quoted from the LAB2 - Basic circuits handout:
-
-1.	Remove R5. The ending circuit should look as shown in Figure 3. Notice that I3 only goes through R4 now. It is no longer split with R5.
-2.	Measure the voltage across R4, the same voltage that would be applied to the “load”. This is the same VTH.
-3.	Use the DMM in DC current mode and connect it to the terminals of R4. This will act as a short circuit at the load terminals, allowing us to measure IN.
-4.	Remove the DCPS leads from the circuit and replace them with one wire joining the disconnected end of R1 with the disconnected ends of R3 or R4.
-5.	Use the DMM as an Ohm meter to measure the equivalent resistance (RTH/RN) for the whole passive circuit.
-
-
 VOLTAGE
 |Label|Measured (V)|Calculated (V)|
 |-|-|-|
@@ -144,6 +134,14 @@ VOLTAGE
 |V<sub>5</sub>|2.941|3|
 
 *Table 2*. Voltages Comparison
+
+The team further went to uncover the circuits Thevenin-Northn Equivalents using the following procedure as quoted from the LAB2 - Basic circuits handout:
+
+1.	Remove R5. The ending circuit should look as shown in Figure 3. Notice that I3 only goes through R4 now. It is no longer split with R5.
+2.	Measure the voltage across R4, the same voltage that would be applied to the “load”. This is the same VTH.
+3.	Use the DMM in DC current mode and connect it to the terminals of R4. This will act as a short circuit at the load terminals, allowing us to measure IN.
+4.	Remove the DCPS leads from the circuit and replace them with one wire joining the disconnected end of R1 with the disconnected ends of R3 or R4.
+5.	Use the DMM as an Ohm meter to measure the equivalent resistance (RTH/RN) for the whole passive circuit.
 
 |Label|Measured|Calculated|
 |-|-|-|
