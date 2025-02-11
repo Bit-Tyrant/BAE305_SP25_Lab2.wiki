@@ -5,7 +5,7 @@ By: Zachary Lloyd, Andrew Meade, and Z Uruakpa
 
 ## Summary
 ***
-
+In this lab, we wanted to verify some fundamental theorems of electrical engineering- Kirchoff's Voltage and Current Laws, and Thevenin/Norton's theory of superposition. Kirchoff's laws are a basic tool of circuit analysis used in Physics and Electrical Engineering to find unknown currents and voltages of circuit components. Kirchoff's Current Law states that all the currents going into and out of a junction in a circuit add to zero, and the Voltage Law, also called the looop rule, states that if you follow a complete loop in a circuit-either around the whole thing or just one section that forms a closed loop- the voltages will ultimately cancel out to zero. Thevenin's superposition theorem states that we can replace the many components of  a more complicated circuit with one equivalent voltage and resistance, found by removing the "load", and measuring the voltage drop that would exist across the load, to be called Vth. We can measure or add up the resistance of the entire circuit with voltage and current sources turned to zero to get the equivalent resistance, Rth. To test these laws, we created two circuits and measured these values to verify if they matched our calculations. We used this as an opportunity to learn soldering, as we soldered one of the circuits ourselves. It was also a chance to verify with instruments the kind of calculations we've been doing on paper in Physics 2 and EE 305. 
 ## Materials
 ***
 
