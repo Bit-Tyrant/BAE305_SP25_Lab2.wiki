@@ -158,6 +158,7 @@ The voltages, as seen in *Table 2*, comply with Kirchhoff's Voltage Law. Based o
 |R<sub>5</sub>|2.6016|
 
 *Table 4*. Power dissipated by each resistor, calculated.
+
 We were able to find that our components dissipated all the power supplied by the voltage source.
 We were also able to find that our calculated values for Thevenin/Norton equivalent resistances, voltages and current were consistent with what we expected to find,as shown in table 3. 
 ## Conclusion
