@@ -149,15 +149,16 @@ The voltages, as seen in *Table 2*, comply with Kirchhoff's Voltage Law. Based o
 |Total Power (W)||
 |-|-|
 
-|Label|Power Dissipated (W)|
+|Label|Power Dissipated (W)|24
 |-|-|
-|R<sub>1</sub>||
-|R<sub>2</sub>||
-|R<sub>3</sub>||
-|R<sub>4</sub>||
-|R<sub>5</sub>||
+|R<sub>1</sub>|6.96|
+|R<sub>2</sub>|2.68|
+|R<sub>3</sub>|5.952|
+|R<sub>4</sub>|6.543|
+|R<sub>5</sub>|2.6016|
 
 *Table 4*. Power dissipated by each resistor, calculated.
+We were able to find that our components dissipated all the power supplied by the voltage source.
 
 ## Conclusion
 ***
