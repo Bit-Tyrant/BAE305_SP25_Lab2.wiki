@@ -132,9 +132,9 @@ VOLTAGE
 
 |Label|Measured|Calculated|
 |-|-|-|
-|V<sub>TH</sub> (V)|8.05|-|
-|I<sub>N</sub> (mA)|2.12|-| 
-|R<sub>TH</sub>/<sub>N</sub> (k&Omega;)|24.3|-|
+|V<sub>TH</sub> (V)|8.05|8.08|
+|I<sub>N</sub> (mA)|2.12|2.1| 
+|R<sub>TH</sub>/<sub>N</sub> (k&Omega;)|24.3|24.54|
 
 *Table 3*. Thevenin-Norton Equivalents
 
@@ -146,10 +146,10 @@ The currents, as seen in *Table 1*, are at most 0.22mA different from the expect
 
 The voltages, as seen in *Table 2*, comply with Kirchhoff's Voltage Law. Based on KVL, the sum of all the voltages around any closed loop in a circuit is equal to zero.
 
-|Total Power (W)||
+|Total Power (W)|24|
 |-|-|
 
-|Label|Power Dissipated (W)|24
+|Label|Power Dissipated (W)|
 |-|-|
 |R<sub>1</sub>|6.96|
 |R<sub>2</sub>|2.68|
@@ -159,7 +159,7 @@ The voltages, as seen in *Table 2*, comply with Kirchhoff's Voltage Law. Based o
 
 *Table 4*. Power dissipated by each resistor, calculated.
 We were able to find that our components dissipated all the power supplied by the voltage source.
-
+We were also able to find that our calculated values for Thevenin/Norton equivalent resistances, voltages and current were consistent with what we expected to find,as shown in table 3. 
 ## Conclusion
 ***
 In this lab, we wanted to verify some fundamental theorems of electrical engineering- Kirchoff's Voltage and Current Laws, and Thevenin/Norton's theory of superposition. Kirchoff's laws are a basic tool of circuit analysis used in Physics and Electrical Engineering to find unknown currents and voltages of circuit components. To test these laws, we created two circuits and measured these values to verify if they matched our calculations. We used this as an opportunity to learn soldering, as we soldered one of the circuits ourselves. It was also a chance to verify with instruments the kind of calculations we've been doing on paper in Physics 2 and EE 305. With this lab we were able to see that our values for Kirchoff's laws did match what we measured within the tolerance of our components. We were also able to alter our circuit, removing the load to test voltage across load and connecting both ends of the whole circuit with the voltage source off to find  equivalent resistance directly with the DMM. This was particularly instructive, as that aspect of Thevenin problems in the past had been purely theoretical. To be able to see that these "equivalent" values were actually directly measurable on a simple circuit was interesting. 
