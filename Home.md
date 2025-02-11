@@ -63,8 +63,11 @@ As with the 1st circuit, the 2nd circuit was designed to match the circuit diagr
 
 ## Test Procedure
 ***
+Test results were acquired using the following procedure:
+
 
 ### Circuit 1
+The DC Power Supply in circuit 1 was set at 10VDC and connect it to the circuit, and its voltage drop across each resistor was measured using the fluke DMM
 
 ![20250130_150955](https://github.com/user-attachments/assets/5773d9e4-2833-40d2-bc65-100e2090a847)
 *Image 5*. The setup for the circuit board's connection to a power source and the DMM.
@@ -105,6 +108,9 @@ Resistors:
 |1.23|1.24|
 
 ### Circuit 2
+
+For circuit 2, Resistor values were verified using the fluke DMM and the current through all the resistors was measured as well as the voltage drop across all the resistors. 
+All values were recorded in tables, with table 1 being for currents and table 2 for voltage drop
 |Voltage (V)|9.98|
 |-|-|
 
